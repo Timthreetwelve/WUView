@@ -306,7 +306,7 @@ internal sealed partial class NavigationViewModel : ObservableObject
 
         try
         {
-            if (ClipboardHelper.CopyTextToClipboard(text))
+            if (await ClipboardHelper.CopyTextToClipboardAsync(text))
             {
                 _log.Debug($"{text.Length} characters copied to the clipboard");
                 SnackbarMsg.ClearAndQueueMessage(GetStringResource("MsgText_CopiedToClipboard"));
