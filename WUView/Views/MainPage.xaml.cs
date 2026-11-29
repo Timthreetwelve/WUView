@@ -33,31 +33,40 @@ public partial class MainPage : UserControl
 
     #region HResult click event
     /// <summary>
-    /// Put HResult in clipboard and open Windows Update error code site
+    /// Put HResult in clipboard and open Windows Update error code site.
     /// </summary>
     private void HResult_PreviewMouseDown(object sender, MouseButtonEventArgs e)
     {
         if (HypHResult.Inlines.FirstInline is Run run)
         {
-            try
-            {
-                if (ClipboardHelper.CopyTextToClipboard(run.Text))
-                {
-                    SnackbarMsg.ClearAndQueueMessage(string.Format(CultureInfo.InvariantCulture,
-                        MsgTextHResultCopiedToClipboard, run.Text), 3000);
-                }
-            }
-            catch (Exception ex)
-            {
-                _log.Error(ex, "Could not open clipboard for HResult");
-            }
+            _ = CopyHResultToClipboardAsync(run.Text);
         }
+
         _log.Debug($"{GetStringResource("MsgText_Opening")} {AppConstUri.HResultCodeUrl}");
         Process p = new();
         p.StartInfo.FileName = AppConstUri.HResultCodeUrl.AbsoluteUri;
         p.StartInfo.UseShellExecute = true;
         p.Start();
         e.Handled = true;
+    }
+
+    /// <summary>
+    /// Split into two methods to allow the clipboard copy to be async, which is not allowed in an event handler.
+    /// </summary>
+    private static async Task CopyHResultToClipboardAsync(string hResult)
+    {
+        try
+        {
+            if (await ClipboardHelper.CopyTextToClipboardAsync(hResult))
+            {
+                SnackbarMsg.ClearAndQueueMessage(string.Format(CultureInfo.InvariantCulture,
+                    MsgTextHResultCopiedToClipboard, hResult), 3000);
+            }
+        }
+        catch (Exception ex)
+        {
+            _log.Error(ex, "Could not open clipboard for HResult");
+        }
     }
     #endregion HResult click event
 
