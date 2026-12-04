@@ -1,4 +1,4 @@
-﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:sys="clr-namespace:System;assembly=mscorlib">
 
@@ -15,7 +15,7 @@
 
         Translation contributed by:  RB
 
-        Date last update:            25.10.2026
+        Date last update:            04.12.2026
 
         ========================================================================
     -->
@@ -38,6 +38,7 @@
     <sys:String x:Key="About_License">Licenza</sys:String>
     <sys:String x:Key="About_LicenseText">Questo progetto è concesso in licenza secondo i termini della licenza MIT.</sys:String>
     <sys:String x:Key="About_LicenseToolTip">Visualizza il documento della licenza</sys:String>
+    <sys:String x:Key="About_Shortcuts">Tasti rapidi</sys:String>
     <sys:String x:Key="About_Translations">Traduzioni</sys:String>
     <sys:String x:Key="About_UpdateFound">È disponibile una nuova versione del programma</sys:String>
     <sys:String x:Key="About_UpdateFoundTooltip">Clic  qui per andare alla pagina GitHub del programma</sys:String>
@@ -198,6 +199,7 @@
     <sys:String x:Key="SettingsItem_ParseAdditional">L'esclusione degli elementi analizza il numero KB, il risultato e l'ID aggiornamento oltre al titolo dell'aggiornamento</sys:String>
     <sys:String x:Key="SettingsItem_RowHeight">Altezza riga</sys:String>
     <sys:String x:Key="SettingsItem_SelectFirstRow">All'avvio seleziona la prima riga</sys:String>
+    <sys:String x:Key="SettingsItem_ShowCopyButton">Visualizza pulsante 'Copia' accanto ai dettagli</sys:String>
     <sys:String x:Key="SettingsItem_ShowDetails">Visualizza pannello Dettagli</sys:String>
     <sys:String x:Key="SettingsItem_ShowExit">Visualizza 'Esci' nella barra navigazione</sys:String>
     <sys:String x:Key="SettingsItem_ShowLogWarnings">Visualizza messaggi avviso nel registro per valori HResult diversi da zero</sys:String>
@@ -256,6 +258,50 @@
     <sys:String x:Key="SettingsEnum_Theme_Light">Chiaro</sys:String>
     <sys:String x:Key="SettingsEnum_Theme_LightGray">Grafite pallida</sys:String>
     <sys:String x:Key="SettingsEnum_Theme_System">Sistema</sys:String>
+   <!--Keyboard Shortcuts-->
+    <sys:String x:Key="Shortcut_ClearFilter_Description">Cancella casella filtro (pagina Aggiornamenti)</sys:String>
+    <sys:String x:Key="Shortcut_ClearFilter_Gesture">Esc</sys:String>
+    <sys:String x:Key="Shortcut_CompareLanguage_Description">Confronta lingua attuale con en-US</sys:String>
+    <sys:String x:Key="Shortcut_CompareLanguage_Gesture">Ctrl+Miausc+K</sys:String>
+    <sys:String x:Key="Shortcut_CycleAccentColor_Description">Scorri colori accentati</sys:String>
+    <sys:String x:Key="Shortcut_CycleAccentColor_Gesture">Ctrl+Maiusc+C</sys:String>
+    <sys:String x:Key="Shortcut_CycleDateFormat_Description">Scorri formati data griglia</sys:String>
+    <sys:String x:Key="Shortcut_CycleDateFormat_Gesture">Ctrl+T</sys:String>
+    <sys:String x:Key="Shortcut_CycleRowHeight_Description">Scorri spaziatura altezza righe</sys:String>
+    <sys:String x:Key="Shortcut_CycleRowHeight_Gesture">Ctrl+Maiusc+R</sys:String>
+    <sys:String x:Key="Shortcut_CycleTheme_Description">Scorri temi applicazione</sys:String>
+    <sys:String x:Key="Shortcut_CycleTheme_Gesture">Ctrl+Maiusc+T</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseFontSize_Description">Diminuisci dimensione font visualizzazione</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseFontSize_Gesture">Ctrl+Maiusc+Meno/Ctrl+Miausc+TastNum Meno</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseUISize_Description">Riduci dimensioni interfaccia utente</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseUISize_Gesture">Ctrl+Meno/Ctrl+TasNum Meno</sys:String>
+    <sys:String x:Key="Shortcut_EditExcludeList_Description">Modifica elenco esclusioni</sys:String>
+    <sys:String x:Key="Shortcut_EditExcludeList_Gesture">Ctrl+L</sys:String>
+    <sys:String x:Key="Shortcut_FocusFilter_Description">Metti a fuoco casella filtro</sys:String>
+    <sys:String x:Key="Shortcut_FocusFilter_Gesture">Ctrl+F</sys:String>
+    <sys:String x:Key="Shortcut_GoToAbout_Description">Apri pagina Informazioni (questa pagina)</sys:String>
+    <sys:String x:Key="Shortcut_GoToAbout_Gesture">F1</sys:String>
+    <sys:String x:Key="Shortcut_GoToSettings_Description">Apri pagina Impostazioni</sys:String>
+    <sys:String x:Key="Shortcut_GoToSettings_Gesture">Ctrl+Virgola</sys:String>
+    <sys:String x:Key="Shortcut_GoToUpdates_Description">Apri pagina Aggiornamenti</sys:String>
+    <sys:String x:Key="Shortcut_GoToUpdates_Gesture">Ctrl+U</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseFontSize_Description">Aumenta dimensione font visualizzazione</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseFontSize_Gesture">Ctrl+Maiusc+Più/Ctrl+Maiusc+TastNum Più</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseUISize_Description">Aumenta dimensioni interfaccia utente</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseUISize_Gesture">Ctrl+Più/Ctrl+TastNum Più</sys:String>
+    <sys:String x:Key="Shortcut_OpenAppFolder_Description">Apri cartella applicazione</sys:String>
+    <sys:String x:Key="Shortcut_OpenAppFolder_Gesture">Ctrl+Maiusc+F</sys:String>
+    <sys:String x:Key="Shortcut_OpenSettingsFile_Description">Apri file impostazioni</sys:String>
+    <sys:String x:Key="Shortcut_OpenSettingsFile_Gesture">Ctrl+Maiusc+S</sys:String>
+    <sys:String x:Key="Shortcut_RefreshUpdates_Description">Aggiorna aggiornamenti</sys:String>
+    <sys:String x:Key="Shortcut_RefreshUpdates_Gesture">F5</sys:String>
+    <sys:String x:Key="Shortcut_RemoveColumnSort_Description">Rimuovi ordinamento colonne</sys:String>
+    <sys:String x:Key="Shortcut_RemoveColumnSort_Gesture">Ctrl+R</sys:String>
+    <sys:String x:Key="Shortcut_ToggleDetails_Description">Attiva/disattiva pannello dettagli</sys:String>
+    <sys:String x:Key="Shortcut_ToggleDetails_Gesture">Ctrl+D</sys:String>
+    <sys:String x:Key="Shortcut_ToggleExcluded_Description">Attiva/disattiva elementi esclusi</sys:String>
+    <sys:String x:Key="Shortcut_ToggleExcluded_Gesture">Ctrl+E</sys:String>
+
 
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
     LANGUAGE FILE UPDATES
@@ -373,14 +419,64 @@
     <!-- U | SettingsItem_TranslationToolTipLine2 - Added xml:space="preserve" and line break character &#x0a; -->
     <!-- End of changes on 2026/07/29 @ 18:00 UTC -->
 
-    <!-- Begin changes on 2026/07/29 @ 21:00 UTC-->
+    <!-- Begin changes on 2026/07/29 @ 21:00 UTC -->
     <!-- A | SettingsEnum_Theme_LightGray  -->
     <!-- A | SettingsItem_LightModeTheme  -->
     <!-- A | SettingsItem_DarkModeTheme  -->
-    <!-- End of changes on 2026/07/29 @ 21:00 UTC-->
+    <!-- End of changes on 2026/07/29 @ 21:00 UTC -->
 
-    <!-- Begin changes on 2026/10/25 @ 16:00 UTC-->
+    <!-- Begin changes on 2026/10/25 @ 16:00 UTC -->
     <!-- A | MsgText_Error_FileExplorer  -->
-    <!-- End of changes on 2026/10/25 @ 16:00 UTC-->
+    <!-- End of changes on 2026/10/25 @ 16:00 UTC -->
+
+    <!-- Begin changes on 2026/11/09 @ 01:00 UTC -->
+    <!-- A | SettingsItem_ShowCopyButton -->
+    <!-- End of changes on 2026/11/09 @ 01:00 UTC -->
+
+    <!-- Begin changes on 2026/10/26 @ 16:30 UTC -->
+    <!-- A | About_Shortcuts -->
+    <!-- A | Shortcut_CycleDateFormat_Description -->
+    <!-- A | Shortcut_CycleDateFormat_Gesture -->
+    <!-- A | Shortcut_ClearFilter_Description -->
+    <!-- A | Shortcut_ClearFilter_Gesture -->
+    <!-- A | Shortcut_CompareLanguage_Description -->
+    <!-- A | Shortcut_CompareLanguage_Gesture -->
+    <!-- A | Shortcut_CycleAccentColor_Description -->
+    <!-- A | Shortcut_CycleAccentColor_Gesture -->
+    <!-- A | Shortcut_CycleRowHeight_Description -->
+    <!-- A | Shortcut_CycleRowHeight_Gesture -->
+    <!-- A | Shortcut_CycleTheme_Description -->
+    <!-- A | Shortcut_CycleTheme_Gesture -->
+    <!-- A | Shortcut_DecreaseFontSize_Description -->
+    <!-- A | Shortcut_DecreaseFontSize_Gesture -->
+    <!-- A | Shortcut_DecreaseUISize_Description -->
+    <!-- A | Shortcut_DecreaseUISize_Gesture -->
+    <!-- A | Shortcut_EditExcludeList_Description -->
+    <!-- A | Shortcut_EditExcludeList_Gesture -->
+    <!-- A | Shortcut_FocusFilter_Description -->
+    <!-- A | Shortcut_FocusFilter_Gesture -->
+    <!-- A | Shortcut_GoToAbout_Description -->
+    <!-- A | Shortcut_GoToAbout_Gesture -->
+    <!-- A | Shortcut_GoToSettings_Description -->
+    <!-- A | Shortcut_GoToSettings_Gesture -->
+    <!-- A | Shortcut_GoToUpdates_Description -->
+    <!-- A | Shortcut_GoToUpdates_Gesture -->
+    <!-- A | Shortcut_IncreaseFontSize_Description -->
+    <!-- A | Shortcut_IncreaseFontSize_Gesture -->
+    <!-- A | Shortcut_IncreaseUISize_Description -->
+    <!-- A | Shortcut_IncreaseUISize_Gesture -->
+    <!-- A | Shortcut_OpenAppFolder_Description -->
+    <!-- A | Shortcut_OpenAppFolder_Gesture -->
+    <!-- A | Shortcut_OpenSettingsFile_Description -->
+    <!-- A | Shortcut_OpenSettingsFile_Gesture -->
+    <!-- A | Shortcut_RefreshUpdates_Description -->
+    <!-- A | Shortcut_RefreshUpdates_Gesture -->
+    <!-- A | Shortcut_RemoveColumnSort_Description -->
+    <!-- A | Shortcut_RemoveColumnSort_Gesture -->
+    <!-- A | Shortcut_ToggleDetails_Description -->
+    <!-- A | Shortcut_ToggleDetails_Gesture -->
+    <!-- A | Shortcut_ToggleExcluded_Description -->
+    <!-- A | Shortcut_ToggleExcluded_Gesture -->
+    <!-- End of changes on 2026/10/26 @ 16:30 UTC -->
 
 </ResourceDictionary>
