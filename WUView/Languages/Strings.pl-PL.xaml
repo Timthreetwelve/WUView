@@ -15,7 +15,7 @@
 
         Translation contributed by:  FadeMind & Google Translate
 
-        Date last update:            2026/10/25
+        Date last update:            2026/12/04
 
         ========================================================================
     -->
@@ -38,6 +38,7 @@
     <sys:String x:Key="About_License">Licencja</sys:String>
     <sys:String x:Key="About_LicenseText">Ten projekt jest licencjonowany na warunkach licencji MIT.</sys:String>
     <sys:String x:Key="About_LicenseToolTip">Zobacz licencję</sys:String>
+    <sys:String x:Key="About_Shortcuts">Skróty klawiaturowe</sys:String>
     <sys:String x:Key="About_Translations">Tłumaczenia</sys:String>
     <sys:String x:Key="About_UpdateFound">Dostępne jest nowsze wydanie</sys:String>
     <sys:String x:Key="About_UpdateFoundTooltip">Kliknij, aby przejść do strony wydania w serwisie GitHub</sys:String>
@@ -200,6 +201,7 @@
     <sys:String x:Key="SettingsItem_SelectFirstRow">Wybierz pierwszy wiersz na początku</sys:String>
     <sys:String x:Key="SettingsItem_ShowDetails">Pokaż panel szczegółów</sys:String>
     <sys:String x:Key="SettingsItem_ShowExit">Pokaż wyjście na pasku nawigacji</sys:String>
+    <sys:String x:Key="SettingsItem_ShowCopyButton">Pokaż przycisk Kopiuj obok szczegółów</sys:String>
     <sys:String x:Key="SettingsItem_ShowLogWarnings">Wyświetlaj komunikaty ostrzegawcze w dzienniku dla niezerowych wartości HResult</sys:String>
     <sys:String x:Key="SettingsItem_ShowTodayInBold">Wyświetlaj aktualizacje z bieżącą datą pogrubioną czcionką</sys:String>
     <sys:String x:Key="SettingsItem_SnackbarAccentColor">Użyj koloru akcentu dla tła komunikatu</sys:String>
@@ -256,6 +258,49 @@
     <sys:String x:Key="SettingsEnum_Theme_System">System</sys:String>
     <sys:String x:Key="SettingsEnum_DateFormat_RegionalDate">Region: Tylko data</sys:String>
     <sys:String x:Key="SettingsEnum_DateFormat_RegionalDateTime">Region: Data i czas</sys:String>
+    <!--Keyboard Shortcuts-->
+    <sys:String x:Key="Shortcut_ClearFilter_Description">Wyczyść pole filtra (strona Aktualizacje)</sys:String>
+    <sys:String x:Key="Shortcut_ClearFilter_Gesture">Esc</sys:String>
+    <sys:String x:Key="Shortcut_CompareLanguage_Description">Porównaj bieżący język z en-US</sys:String>
+    <sys:String x:Key="Shortcut_CompareLanguage_Gesture">Ctrl+Shift+K</sys:String>
+    <sys:String x:Key="Shortcut_CycleAccentColor_Description">Przełączaj kolory akcentu</sys:String>
+    <sys:String x:Key="Shortcut_CycleAccentColor_Gesture">Ctrl+Shift+C</sys:String>
+    <sys:String x:Key="Shortcut_CycleDateFormat_Description">Przełączaj formaty daty w siatce</sys:String>
+    <sys:String x:Key="Shortcut_CycleDateFormat_Gesture">Ctrl+T</sys:String>
+    <sys:String x:Key="Shortcut_CycleRowHeight_Description">Przełączaj odstępy wysokości wierszy</sys:String>
+    <sys:String x:Key="Shortcut_CycleRowHeight_Gesture">Ctrl+Shift+R</sys:String>
+    <sys:String x:Key="Shortcut_CycleTheme_Description">Przełączaj motywy aplikacji</sys:String>
+    <sys:String x:Key="Shortcut_CycleTheme_Gesture">Ctrl+Shift+T</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseFontSize_Description">Zmniejsz rozmiar czcionki wyświetlania</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseFontSize_Gesture">Ctrl+Shift+Minus / Ctrl+Shift+Numpad Minus</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseUISize_Description">Zmniejsz rozmiar interfejsu użytkownika</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseUISize_Gesture">Ctrl+Minus / Ctrl+Numpad Minus</sys:String>
+    <sys:String x:Key="Shortcut_EditExcludeList_Description">Edytuj listę wykluczeń</sys:String>
+    <sys:String x:Key="Shortcut_EditExcludeList_Gesture">Ctrl+L</sys:String>
+    <sys:String x:Key="Shortcut_FocusFilter_Description">Skup się na polu filtra</sys:String>
+    <sys:String x:Key="Shortcut_FocusFilter_Gesture">Ctrl+F</sys:String>
+    <sys:String x:Key="Shortcut_GoToAbout_Description">Otwórz stronę Informacje (ta strona)</sys:String>
+    <sys:String x:Key="Shortcut_GoToAbout_Gesture">F1</sys:String>
+    <sys:String x:Key="Shortcut_GoToSettings_Description">Otwórz stronę Ustawienia</sys:String>
+    <sys:String x:Key="Shortcut_GoToSettings_Gesture">Ctrl+Przecinek</sys:String>
+    <sys:String x:Key="Shortcut_GoToUpdates_Description">Otwórz stronę Aktualizacje</sys:String>
+    <sys:String x:Key="Shortcut_GoToUpdates_Gesture">Ctrl+U</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseFontSize_Description">Zwiększ rozmiar czcionki wyświetlania</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseFontSize_Gesture">Ctrl+Shift+Plus / Ctrl+Shift+Numpad Plus</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseUISize_Description">Zwiększ rozmiar interfejsu użytkownika</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseUISize_Gesture">Ctrl+Plus / Ctrl+Numpad Plus</sys:String>
+    <sys:String x:Key="Shortcut_OpenAppFolder_Description">Otwórz folder aplikacji</sys:String>
+    <sys:String x:Key="Shortcut_OpenAppFolder_Gesture">Ctrl+Shift+F</sys:String>
+    <sys:String x:Key="Shortcut_OpenSettingsFile_Description">Otwórz plik ustawień</sys:String>
+    <sys:String x:Key="Shortcut_OpenSettingsFile_Gesture">Ctrl+Shift+S</sys:String>
+    <sys:String x:Key="Shortcut_RefreshUpdates_Description">Odśwież aktualizacje</sys:String>
+    <sys:String x:Key="Shortcut_RefreshUpdates_Gesture">F5</sys:String>
+    <sys:String x:Key="Shortcut_RemoveColumnSort_Description">Usuń sortowanie kolumn</sys:String>
+    <sys:String x:Key="Shortcut_RemoveColumnSort_Gesture">Ctrl+R</sys:String>
+    <sys:String x:Key="Shortcut_ToggleDetails_Description">Przełącz panel szczegółów</sys:String>
+    <sys:String x:Key="Shortcut_ToggleDetails_Gesture">Ctrl+D</sys:String>
+    <sys:String x:Key="Shortcut_ToggleExcluded_Description">Przełącz elementy wykluczone</sys:String>
+    <sys:String x:Key="Shortcut_ToggleExcluded_Gesture">Ctrl+E</sys:String>
 
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
     LANGUAGE FILE UPDATES

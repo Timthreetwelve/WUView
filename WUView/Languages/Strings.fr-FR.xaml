@@ -15,7 +15,7 @@
 
         Translation contributed by:  @Timthreetwelve & Google Translate
 
-        Date LAST UPDATE:            2026/10/25
+        Date LAST UPDATE:            2026/12/04
 
         ========================================================================
     -->
@@ -38,6 +38,7 @@
     <sys:String x:Key="About_License">Licence</sys:String>
     <sys:String x:Key="About_LicenseText">Ce projet est sous licence selon les termes de la licence MIT.</sys:String>
     <sys:String x:Key="About_LicenseToolTip">Consulter le document de licence</sys:String>
+    <sys:String x:Key="About_Shortcuts">Raccourcis clavier</sys:String>
     <sys:String x:Key="About_Translations">Traductions</sys:String>
     <sys:String x:Key="About_UpdateFound">Une nouvelle version est disponible</sys:String>
     <sys:String x:Key="About_UpdateFoundTooltip">Cliquez ici pour accéder à la page des versions sur GitHub</sys:String>
@@ -198,6 +199,7 @@
     <sys:String x:Key="SettingsItem_ParseAdditional">L'exclusion d'éléments analyse le numéro de la base de connaissances, le résultat et l'ID de la mise à jour en plus du titre de la mise à jour.</sys:String>
     <sys:String x:Key="SettingsItem_RowHeight">Hauteur de rangée</sys:String>
     <sys:String x:Key="SettingsItem_SelectFirstRow">Sélectionnez la première ligne au démarrage</sys:String>
+    <sys:String x:Key="SettingsItem_ShowCopyButton">Afficher le bouton Copier à côté des détails</sys:String>
     <sys:String x:Key="SettingsItem_ShowDetails">Afficher le panneau Détails</sys:String>
     <sys:String x:Key="SettingsItem_ShowExit">Afficher la sortie dans la barre de navigation</sys:String>
     <sys:String x:Key="SettingsItem_ShowLogWarnings">Afficher les messages d'avertissement dans le journal pour les valeurs HResult non nulles</sys:String>
@@ -256,7 +258,49 @@
     <sys:String x:Key="SettingsEnum_Theme_Light">Lumière</sys:String>
     <sys:String x:Key="SettingsEnum_Theme_LightGray">Graphite pâle</sys:String>
     <sys:String x:Key="SettingsEnum_Theme_System">Système</sys:String>
-
+    <!--Keyboard Shortcuts-->
+    <sys:String x:Key="Shortcut_ClearFilter_Description">Effacer la zone de filtre (page Mises à jour)</sys:String>
+    <sys:String x:Key="Shortcut_ClearFilter_Gesture">Échap</sys:String>
+    <sys:String x:Key="Shortcut_CompareLanguage_Description">Comparer la langue actuelle avec en-US</sys:String>
+    <sys:String x:Key="Shortcut_CompareLanguage_Gesture">Ctrl+Maj+K</sys:String>
+    <sys:String x:Key="Shortcut_CycleAccentColor_Description">Parcourir les couleurs d'accentuation</sys:String>
+    <sys:String x:Key="Shortcut_CycleAccentColor_Gesture">Ctrl+Maj+C</sys:String>
+    <sys:String x:Key="Shortcut_CycleDateFormat_Description">Parcourir les formats de date de la grille</sys:String>
+    <sys:String x:Key="Shortcut_CycleDateFormat_Gesture">Ctrl+T</sys:String>
+    <sys:String x:Key="Shortcut_CycleRowHeight_Description">Parcourir les espacements de hauteur de ligne</sys:String>
+    <sys:String x:Key="Shortcut_CycleRowHeight_Gesture">Ctrl+Maj+R</sys:String>
+    <sys:String x:Key="Shortcut_CycleTheme_Description">Parcourir les thèmes de l'application</sys:String>
+    <sys:String x:Key="Shortcut_CycleTheme_Gesture">Ctrl+Maj+T</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseFontSize_Description">Diminuer la taille de la police d'affichage</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseFontSize_Gesture">Ctrl+Maj+Moins / Ctrl+Maj+Pavé numérique Moins</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseUISize_Description">Diminuer la taille de l'interface utilisateur</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseUISize_Gesture">Ctrl+Moins / Ctrl+Pavé numérique Moins</sys:String>
+    <sys:String x:Key="Shortcut_EditExcludeList_Description">Modifier la liste d'exclusion</sys:String>
+    <sys:String x:Key="Shortcut_EditExcludeList_Gesture">Ctrl+L</sys:String>
+    <sys:String x:Key="Shortcut_FocusFilter_Description">Mettre le focus sur la zone de filtre</sys:String>
+    <sys:String x:Key="Shortcut_FocusFilter_Gesture">Ctrl+F</sys:String>
+    <sys:String x:Key="Shortcut_GoToAbout_Description">Ouvrir la page À propos (cette page)</sys:String>
+    <sys:String x:Key="Shortcut_GoToAbout_Gesture">F1</sys:String>
+    <sys:String x:Key="Shortcut_GoToSettings_Description">Ouvrir la page Paramètres</sys:String>
+    <sys:String x:Key="Shortcut_GoToSettings_Gesture">Ctrl+Virgule</sys:String>
+    <sys:String x:Key="Shortcut_GoToUpdates_Description">Ouvrir la page Mises à jour</sys:String>
+    <sys:String x:Key="Shortcut_GoToUpdates_Gesture">Ctrl+U</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseFontSize_Description">Augmenter la taille de la police d'affichage</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseFontSize_Gesture">Ctrl+Maj+Plus / Ctrl+Maj+Pavé numérique Plus</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseUISize_Description">Augmenter la taille de l'interface utilisateur</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseUISize_Gesture">Ctrl+Plus / Ctrl+Pavé numérique Plus</sys:String>
+    <sys:String x:Key="Shortcut_OpenAppFolder_Description">Ouvrir le dossier de l'application</sys:String>
+    <sys:String x:Key="Shortcut_OpenAppFolder_Gesture">Ctrl+Maj+F</sys:String>
+    <sys:String x:Key="Shortcut_OpenSettingsFile_Description">Ouvrir le fichier de paramètres</sys:String>
+    <sys:String x:Key="Shortcut_OpenSettingsFile_Gesture">Ctrl+Maj+S</sys:String>
+    <sys:String x:Key="Shortcut_RefreshUpdates_Description">Actualiser les mises à jour</sys:String>
+    <sys:String x:Key="Shortcut_RefreshUpdates_Gesture">F5</sys:String>
+    <sys:String x:Key="Shortcut_RemoveColumnSort_Description">Supprimer le tri des colonnes</sys:String>
+    <sys:String x:Key="Shortcut_RemoveColumnSort_Gesture">Ctrl+R</sys:String>
+    <sys:String x:Key="Shortcut_ToggleDetails_Description">Basculer le volet des détails</sys:String>
+    <sys:String x:Key="Shortcut_ToggleDetails_Gesture">Ctrl+D</sys:String>
+    <sys:String x:Key="Shortcut_ToggleExcluded_Description">Basculer les éléments exclus</sys:String>
+    <sys:String x:Key="Shortcut_ToggleExcluded_Gesture">Ctrl+E</sys:String>
 </ResourceDictionary>
 
 <!-- See Strings.en-US for change history -->

@@ -14,7 +14,7 @@
 
         Translation contributed by:  VAIO & Google Translate
 
-        Date:                        2026/10/25
+        Date:                        2026/12/04
 
         ==================================================================================================================================
     -->
@@ -37,6 +37,7 @@
     <sys:String x:Key="About_License">Licencia</sys:String>
     <sys:String x:Key="About_LicenseText">Tento projekt je licencovaný podľa podmienok licencie MIT.</sys:String>
     <sys:String x:Key="About_LicenseToolTip">Zobraziť licenčný dokument</sys:String>
+    <sys:String x:Key="About_Shortcuts">Klávesové skratky</sys:String>
     <sys:String x:Key="About_Translations">Preklady</sys:String>
     <sys:String x:Key="About_UpdateFound">K dispozícii je novšie vydanie</sys:String>
     <sys:String x:Key="About_UpdateFoundTooltip">Kliknutím prejdete na stránku vydania na GitHube</sys:String>
@@ -197,6 +198,7 @@
     <sys:String x:Key="SettingsItem_ParseAdditional">Vylúčením položiek sa okrem názvu aktualizácie analyzuje aj číslo KB, výsledok a ID aktualizácie</sys:String>
     <sys:String x:Key="SettingsItem_RowHeight">Výška riadku</sys:String>
     <sys:String x:Key="SettingsItem_SelectFirstRow">Vybrať prvý riadok na začiatku</sys:String>
+    <sys:String x:Key="SettingsItem_ShowCopyButton">Zobraziť tlačidlo Kopírovať vedľa podrobností</sys:String>
     <sys:String x:Key="SettingsItem_ShowDetails">Zobraziť panel podrobností</sys:String>
     <sys:String x:Key="SettingsItem_ShowExit">Zobraziť ukončenie na navigačnom paneli</sys:String>
     <sys:String x:Key="SettingsItem_ShowLogWarnings">Zobraziť v denníku varovné správy pre nenulové hodnoty HResult</sys:String>
@@ -255,6 +257,49 @@
     <sys:String x:Key="SettingsEnum_Theme_Light">Svetlo</sys:String>
     <sys:String x:Key="SettingsEnum_Theme_LightGray">Bledý grafit</sys:String>
     <sys:String x:Key="SettingsEnum_Theme_System">Systém</sys:String>
+    <!--Keyboard Shortcuts-->
+    <sys:String x:Key="Shortcut_ClearFilter_Description">Vymazať pole filtra (stránka Aktualizácie)</sys:String>
+    <sys:String x:Key="Shortcut_ClearFilter_Gesture">Esc</sys:String>
+    <sys:String x:Key="Shortcut_CompareLanguage_Description">Porovnať aktuálny jazyk s en-US</sys:String>
+    <sys:String x:Key="Shortcut_CompareLanguage_Gesture">Ctrl+Shift+K</sys:String>
+    <sys:String x:Key="Shortcut_CycleAccentColor_Description">Prechádzať akcentové farby</sys:String>
+    <sys:String x:Key="Shortcut_CycleAccentColor_Gesture">Ctrl+Shift+C</sys:String>
+    <sys:String x:Key="Shortcut_CycleDateFormat_Description">Prechádzať formáty dátumu v mriežke</sys:String>
+    <sys:String x:Key="Shortcut_CycleDateFormat_Gesture">Ctrl+T</sys:String>
+    <sys:String x:Key="Shortcut_CycleRowHeight_Description">Prechádzať výšku riadkov</sys:String>
+    <sys:String x:Key="Shortcut_CycleRowHeight_Gesture">Ctrl+Shift+R</sys:String>
+    <sys:String x:Key="Shortcut_CycleTheme_Description">Prechádzať témy aplikácie</sys:String>
+    <sys:String x:Key="Shortcut_CycleTheme_Gesture">Ctrl+Shift+T</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseFontSize_Description">Zmenšiť veľkosť písma zobrazenia</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseFontSize_Gesture">Ctrl+Shift+Minus / Ctrl+Shift+Numpad Minus</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseUISize_Description">Zmenšiť veľkosť používateľského rozhrania</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseUISize_Gesture">Ctrl+Minus / Ctrl+Numpad Minus</sys:String>
+    <sys:String x:Key="Shortcut_EditExcludeList_Description">Upraviť zoznam vylúčených položiek</sys:String>
+    <sys:String x:Key="Shortcut_EditExcludeList_Gesture">Ctrl+L</sys:String>
+    <sys:String x:Key="Shortcut_FocusFilter_Description">Zamerať sa na pole filtra</sys:String>
+    <sys:String x:Key="Shortcut_FocusFilter_Gesture">Ctrl+F</sys:String>
+    <sys:String x:Key="Shortcut_GoToAbout_Description">Otvoriť stránku O aplikácii (táto stránka)</sys:String>
+    <sys:String x:Key="Shortcut_GoToAbout_Gesture">F1</sys:String>
+    <sys:String x:Key="Shortcut_GoToSettings_Description">Otvoriť stránku Nastavenia</sys:String>
+    <sys:String x:Key="Shortcut_GoToSettings_Gesture">Ctrl+čiarka</sys:String>
+    <sys:String x:Key="Shortcut_GoToUpdates_Description">Otvoriť stránku Aktualizácie</sys:String>
+    <sys:String x:Key="Shortcut_GoToUpdates_Gesture">Ctrl+U</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseFontSize_Description">Zväčšiť veľkosť písma zobrazenia</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseFontSize_Gesture">Ctrl+Shift+Plus / Ctrl+Shift+Numpad Plus</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseUISize_Description">Zväčšiť veľkosť používateľského rozhrania</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseUISize_Gesture">Ctrl+Plus / Ctrl+Numpad Plus</sys:String>
+    <sys:String x:Key="Shortcut_OpenAppFolder_Description">Otvoriť priečinok aplikácie</sys:String>
+    <sys:String x:Key="Shortcut_OpenAppFolder_Gesture">Ctrl+Shift+F</sys:String>
+    <sys:String x:Key="Shortcut_OpenSettingsFile_Description">Otvoriť súbor nastavení</sys:String>
+    <sys:String x:Key="Shortcut_OpenSettingsFile_Gesture">Ctrl+Shift+S</sys:String>
+    <sys:String x:Key="Shortcut_RefreshUpdates_Description">Obnoviť aktualizácie</sys:String>
+    <sys:String x:Key="Shortcut_RefreshUpdates_Gesture">F5</sys:String>
+    <sys:String x:Key="Shortcut_RemoveColumnSort_Description">Odstrániť zoradenie stĺpca</sys:String>
+    <sys:String x:Key="Shortcut_RemoveColumnSort_Gesture">Ctrl+R</sys:String>
+    <sys:String x:Key="Shortcut_ToggleDetails_Description">Prepnúť panel podrobností</sys:String>
+    <sys:String x:Key="Shortcut_ToggleDetails_Gesture">Ctrl+D</sys:String>
+    <sys:String x:Key="Shortcut_ToggleExcluded_Description">Prepnúť vylúčené položky</sys:String>
+    <sys:String x:Key="Shortcut_ToggleExcluded_Gesture">Ctrl+E</sys:String>
 
 </ResourceDictionary>
 <!-- See Strings.en-US for change history -->
