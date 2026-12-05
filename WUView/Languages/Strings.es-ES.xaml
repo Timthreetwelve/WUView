@@ -15,7 +15,7 @@
 
         Translation contributed by:  My AWESOME brother Steve
 
-        Date last update:            22026/10/25
+        Date last update:            2026/12/04
 
         =======================================================================
     -->
@@ -199,6 +199,7 @@
     <sys:String x:Key="SettingsItem_ParseAdditional">El excluir elementos analiza el número de KB y el resultado además del título de la actualización</sys:String>
     <sys:String x:Key="SettingsItem_RowHeight">Altura de la fila</sys:String>
     <sys:String x:Key="SettingsItem_SelectFirstRow">Seleccionar la primera fila al inicio</sys:String>
+    <sys:String x:Key="SettingsItem_ShowCopyButton">Mostrar botón Copiar junto a los detalles</sys:String>
     <sys:String x:Key="SettingsItem_ShowDetails">Mostrar panel de detalles</sys:String>
     <sys:String x:Key="SettingsItem_ShowExit">Mostrar Salida en la barra de navegación</sys:String>
     <sys:String x:Key="SettingsItem_ShowLogWarnings">Mostrar mensajes de advertencia en el registro para valores HResult distintos de cero</sys:String>
@@ -281,7 +282,7 @@
     <sys:String x:Key="Shortcut_GoToAbout_Description">Abra la página Acerca de (esta página)</sys:String>
     <sys:String x:Key="Shortcut_GoToAbout_Gesture">F1</sys:String>
     <sys:String x:Key="Shortcut_GoToSettings_Description">Abrir la página de Configuración</sys:String>
-    <sys:String x:Key="Shortcut_GoToSettings_Gesture">Ctrl+Comma</sys:String>
+    <sys:String x:Key="Shortcut_GoToSettings_Gesture">Ctrl+Coma</sys:String>
     <sys:String x:Key="Shortcut_GoToUpdates_Description">Abrir la página de Actualizaciones</sys:String>
     <sys:String x:Key="Shortcut_GoToUpdates_Gesture">Ctrl+U</sys:String>
     <sys:String x:Key="Shortcut_IncreaseFontSize_Description">Aumentar el tamaño de la fuente de visualización</sys:String>

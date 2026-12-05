@@ -15,7 +15,7 @@
 
         Translation contributed by:  @Timthreetwelve & Google Translate
 
-        Date last update:            2026/10/25
+        Date last update:            2026/12/04
 
         ======================================================================
     -->
@@ -38,6 +38,7 @@
     <sys:String x:Key="About_License">llicència</sys:String>
     <sys:String x:Key="About_LicenseText">Aquest projecte té llicència sota els termes de la llicència MIT.</sys:String>
     <sys:String x:Key="About_LicenseToolTip">Consulta el document de la llicència</sys:String>
+    <sys:String x:Key="About_Shortcuts">Dreceres de teclat</sys:String>
     <sys:String x:Key="About_Translations">Traduccions</sys:String>
     <sys:String x:Key="About_UpdateFound">Hi ha disponible una versió més recent</sys:String>
     <sys:String x:Key="About_UpdateFoundTooltip">Feu clic per anar a la pàgina de versions de GitHub</sys:String>
@@ -198,6 +199,7 @@
     <sys:String x:Key="SettingsItem_ParseAdditional">L'exclusió d'elements analitza el número de KB, el resultat i l'ID d'actualització a més del títol de l'actualització</sys:String>
     <sys:String x:Key="SettingsItem_RowHeight">Alçada de fila</sys:String>
     <sys:String x:Key="SettingsItem_SelectFirstRow">Seleccioneu la primera fila a l'inici</sys:String>
+    <sys:String x:Key="SettingsItem_ShowCopyButton">Mostra el botó Copia al costat dels detalls</sys:String>
     <sys:String x:Key="SettingsItem_ShowDetails">Mostra el tauler de detalls</sys:String>
     <sys:String x:Key="SettingsItem_ShowExit">Mostra Sortida a la barra de navegació</sys:String>
     <sys:String x:Key="SettingsItem_ShowLogWarnings">Mostra missatges d'advertència al registre per a valors de HResult diferents de zero</sys:String>
@@ -256,7 +258,49 @@
     <sys:String x:Key="SettingsEnum_Theme_System">Sistema</sys:String>
     <sys:String x:Key="SettingsEnum_DateFormat_RegionalDate">Regional: només data</sys:String>
     <sys:String x:Key="SettingsEnum_DateFormat_RegionalDateTime">Regional: data i hora</sys:String>
-
+    <!--Keyboard Shortcuts-->
+    <sys:String x:Key="Shortcut_ClearFilter_Description">Esborra la caixa de filtre (pàgina d'actualitzacions)</sys:String>
+    <sys:String x:Key="Shortcut_ClearFilter_Gesture">Esc</sys:String>
+    <sys:String x:Key="Shortcut_CompareLanguage_Description">Compara l'idioma actual amb en-US</sys:String>
+    <sys:String x:Key="Shortcut_CompareLanguage_Gesture">Ctrl+Shift+K</sys:String>
+    <sys:String x:Key="Shortcut_CycleAccentColor_Description">Cicla pels colors d'accent</sys:String>
+    <sys:String x:Key="Shortcut_CycleAccentColor_Gesture">Ctrl+Shift+C</sys:String>
+    <sys:String x:Key="Shortcut_CycleDateFormat_Description">Cicla pels formats de data de la quadrícula</sys:String>
+    <sys:String x:Key="Shortcut_CycleDateFormat_Gesture">Ctrl+T</sys:String>
+    <sys:String x:Key="Shortcut_CycleRowHeight_Description">Cicla pels espais d'alçada de fila</sys:String>
+    <sys:String x:Key="Shortcut_CycleRowHeight_Gesture">Ctrl+Shift+R</sys:String>
+    <sys:String x:Key="Shortcut_CycleTheme_Description">Cicla pels temes de l'aplicació</sys:String>
+    <sys:String x:Key="Shortcut_CycleTheme_Gesture">Ctrl+Shift+T</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseFontSize_Description">Disminueix la mida de la font de visualització</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseFontSize_Gesture">Ctrl+Shift+Minus / Ctrl+Shift+Numpad Minus</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseUISize_Description">Disminueix la mida de la IU</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseUISize_Gesture">Ctrl+Minus / Ctrl+Numpad Minus</sys:String>
+    <sys:String x:Key="Shortcut_EditExcludeList_Description">Edita la llista d'exclusió</sys:String>
+    <sys:String x:Key="Shortcut_EditExcludeList_Gesture">Ctrl+L</sys:String>
+    <sys:String x:Key="Shortcut_FocusFilter_Description">Focalitza la caixa de filtre</sys:String>
+    <sys:String x:Key="Shortcut_FocusFilter_Gesture">Ctrl+F</sys:String>
+    <sys:String x:Key="Shortcut_GoToAbout_Description">Obre la pàgina Quant a (aquesta pàgina)</sys:String>
+    <sys:String x:Key="Shortcut_GoToAbout_Gesture">F1</sys:String>
+    <sys:String x:Key="Shortcut_GoToSettings_Description">Obre la pàgina de Configuració</sys:String>
+    <sys:String x:Key="Shortcut_GoToSettings_Gesture">Ctrl+Coma</sys:String>
+    <sys:String x:Key="Shortcut_GoToUpdates_Description">Obre la pàgina d'Actualitzacions</sys:String>
+    <sys:String x:Key="Shortcut_GoToUpdates_Gesture">Ctrl+U</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseFontSize_Description">Augmenta la mida de la font de visualització</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseFontSize_Gesture">Ctrl+Shift+Plus / Ctrl+Shift+Numpad Plus</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseUISize_Description">Augmenta la mida de la IU</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseUISize_Gesture">Ctrl+Plus / Ctrl+Numpad Plus</sys:String>
+    <sys:String x:Key="Shortcut_OpenAppFolder_Description">Obre la carpeta de l'aplicació</sys:String>
+    <sys:String x:Key="Shortcut_OpenAppFolder_Gesture">Ctrl+Shift+F</sys:String>
+    <sys:String x:Key="Shortcut_OpenSettingsFile_Description">Obre el fitxer de configuració</sys:String>
+    <sys:String x:Key="Shortcut_OpenSettingsFile_Gesture">Ctrl+Shift+S</sys:String>
+    <sys:String x:Key="Shortcut_RefreshUpdates_Description">Actualitza les actualitzacions</sys:String>
+    <sys:String x:Key="Shortcut_RefreshUpdates_Gesture">F5</sys:String>
+    <sys:String x:Key="Shortcut_RemoveColumnSort_Description">Elimina l'ordre de la columna</sys:String>
+    <sys:String x:Key="Shortcut_RemoveColumnSort_Gesture">Ctrl+R</sys:String>
+    <sys:String x:Key="Shortcut_ToggleDetails_Description">Mostra/amaga el panell de detalls</sys:String>
+    <sys:String x:Key="Shortcut_ToggleDetails_Gesture">Ctrl+D</sys:String>
+    <sys:String x:Key="Shortcut_ToggleExcluded_Description">Mostra/amaga els elements exclosos</sys:String>
+    <sys:String x:Key="Shortcut_ToggleExcluded_Gesture">Ctrl+E</sys:String>
 </ResourceDictionary>
     
 <!-- See Strings.en-US for change history -->

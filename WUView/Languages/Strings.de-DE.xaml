@@ -16,7 +16,7 @@
         
         Translation contributed by:  @Timthreetwelve with Google Translate & @Henry2o1o
         
-        Date last update:            2026/10/25
+        Date last update:            2026/12/04
         
         ======================================================================
     -->
@@ -39,6 +39,7 @@
     <sys:String x:Key="About_License">Lizenz</sys:String>
     <sys:String x:Key="About_LicenseText">Dieses Projekt ist unter den Bedingungen der MIT-Lizenz lizenziert.</sys:String>
     <sys:String x:Key="About_LicenseToolTip">Sehen Sie sich das Lizenzdokument an</sys:String>
+    <sys:String x:Key="About_Shortcuts">Tastenkombinationen</sys:String>
     <sys:String x:Key="About_Translations">Übersetzungen</sys:String>
     <sys:String x:Key="About_UpdateFound">Eine neuere Version ist verfügbar</sys:String>
     <sys:String x:Key="About_UpdateFoundTooltip">Hier klicken, um die Releases auf Github aufzurufen</sys:String>
@@ -181,6 +182,7 @@
     <sys:String x:Key="SettingsItem_AccentColor">Akzentfarbe</sys:String>
     <sys:String x:Key="SettingsItem_AutoUpdateCheck">Automatisch auf neue Version prüfen, wenn der Über-Dialog geöffnet ist</sys:String>
     <sys:String x:Key="SettingsItem_ChangingLanguageWarning">Wenn Sie die Sprache ändern, wird die Anwendung neu gestartet!</sys:String>
+    <sys:String x:Key="SettingsItem_DarkModeTheme">Dunkelmodus-Design</sys:String>
     <sys:String x:Key="SettingsItem_DateFormat">Rasterdatumsformat</sys:String>
     <sys:String x:Key="SettingsItem_DisplayFont">Schriftart</sys:String>
     <sys:String x:Key="SettingsItem_DisplayFontSize">Schriftgröße</sys:String>
@@ -191,12 +193,14 @@
     <sys:String x:Key="SettingsItem_IncludeDebug">Fügen Sie Meldungen auf Debug-Ebene in die Protokolldatei ein</sys:String>
     <sys:String x:Key="SettingsItem_KeepOnTop">Lassen Sie den Windows Update Viewer über anderen Fenstern</sys:String>
     <sys:String x:Key="SettingsItem_Language">Sprache</sys:String>
+    <sys:String x:Key="SettingsItem_LightModeTheme">Hellmodus-Design</sys:String>
     <sys:String x:Key="SettingsItem_NumberOfUpdates">Anzahl der Updates</sys:String>
     <sys:String x:Key="SettingsItem_NumberOfUpdatesToolTipLine1">Dies ist die maximale Anzahl von Updates, die verarbeitet werden müssen, bevor Updates ausgeschlossen werden.</sys:String>
     <sys:String x:Key="SettingsItem_NumberOfUpdatesToolTipLine2">Wenn Sie diesen Wert auf einen niedrigeren Wert festlegen, kann die Leistung verbessert werden.</sys:String>
     <sys:String x:Key="SettingsItem_ParseAdditional">Beim Ausschließen von Elementen werden zusätzlich zum Update-Name auch die KB-Nummer, das Ergebnis und die Update-ID analysiert</sys:String>
     <sys:String x:Key="SettingsItem_RowHeight">Zeilenhöhe</sys:String>
     <sys:String x:Key="SettingsItem_SelectFirstRow">Wählen Sie beim Start die erste Zeile aus</sys:String>
+    <sys:String x:Key="SettingsItem_ShowCopyButton">Kopierschaltfläche neben Details anzeigen</sys:String>
     <sys:String x:Key="SettingsItem_ShowDetails">Detailbereich anzeigen</sys:String>
     <sys:String x:Key="SettingsItem_ShowExit">Beenden in der Navigationsleiste anzeigen</sys:String>
     <sys:String x:Key="SettingsItem_ShowLogWarnings">Warnmeldungen im Protokoll für HResult-Werte ungleich Null anzeigen</sys:String>
@@ -253,7 +257,51 @@
     <sys:String x:Key="SettingsEnum_Theme_DarkBlue">Mitternachtblau</sys:String>
     <sys:String x:Key="SettingsEnum_Theme_Darker">Dunkler</sys:String>
     <sys:String x:Key="SettingsEnum_Theme_Light">Hell</sys:String>
+    <sys:String x:Key="SettingsEnum_Theme_LightGray">Hellgrau</sys:String>
     <sys:String x:Key="SettingsEnum_Theme_System">System</sys:String>
+    <!--Keyboard Shortcuts-->
+    <sys:String x:Key="Shortcut_ClearFilter_Description">Filterfeld löschen (Seite „Aktualisierungen“)</sys:String>
+    <sys:String x:Key="Shortcut_ClearFilter_Gesture">Esc</sys:String>
+    <sys:String x:Key="Shortcut_CompareLanguage_Description">Vergleiche die aktuelle Sprache mit en-US</sys:String>
+    <sys:String x:Key="Shortcut_CompareLanguage_Gesture">Strg+Umschalt+K</sys:String>
+    <sys:String x:Key="Shortcut_CycleAccentColor_Description">Durch die Akzentfarben wechseln</sys:String>
+    <sys:String x:Key="Shortcut_CycleAccentColor_Gesture">Strg+Umschalt+C</sys:String>
+    <sys:String x:Key="Shortcut_CycleDateFormat_Description">Durch die Datumsformate der Tabelle wechseln</sys:String>
+    <sys:String x:Key="Shortcut_CycleDateFormat_Gesture">Strg+T</sys:String>
+    <sys:String x:Key="Shortcut_CycleRowHeight_Description">Durch die Zeilenhöhen wechseln</sys:String>
+    <sys:String x:Key="Shortcut_CycleRowHeight_Gesture">Strg+Umschalt+R</sys:String>
+    <sys:String x:Key="Shortcut_CycleTheme_Description">Durch die Anwendungsthemen wechseln</sys:String>
+    <sys:String x:Key="Shortcut_CycleTheme_Gesture">Strg+Umschalt+T</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseFontSize_Description">Schriftgröße verringern</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseFontSize_Gesture">Strg+Umschalt+Minus / Strg+Umschalt+Numpad Minus</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseUISize_Description">UI-Größe verringern</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseUISize_Gesture">Strg+Minus / Strg+Numpad Minus</sys:String>
+    <sys:String x:Key="Shortcut_EditExcludeList_Description">Ausschlussliste bearbeiten</sys:String>
+    <sys:String x:Key="Shortcut_EditExcludeList_Gesture">Strg+L</sys:String>
+    <sys:String x:Key="Shortcut_FocusFilter_Description">Fokus auf das Filterfeld</sys:String>
+    <sys:String x:Key="Shortcut_FocusFilter_Gesture">Strg+F</sys:String>
+    <sys:String x:Key="Shortcut_GoToAbout_Description">Öffne die Seite „Über“ (diese Seite)</sys:String>
+    <sys:String x:Key="Shortcut_GoToAbout_Gesture">F1</sys:String>
+    <sys:String x:Key="Shortcut_GoToSettings_Description">Öffne die Seite „Einstellungen“</sys:String>
+    <sys:String x:Key="Shortcut_GoToSettings_Gesture">Strg+Komma</sys:String>
+    <sys:String x:Key="Shortcut_GoToUpdates_Description">Öffne die Seite „Aktualisierungen“</sys:String>
+    <sys:String x:Key="Shortcut_GoToUpdates_Gesture">Strg+U</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseFontSize_Description">Schriftgröße vergrößern</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseFontSize_Gesture">Strg+Umschalt+Plus / Strg+Umschalt+Numpad Plus</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseUISize_Description">UI-Größe vergrößern</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseUISize_Gesture">Strg+Plus / Strg+Numpad Plus</sys:String>
+    <sys:String x:Key="Shortcut_OpenAppFolder_Description">Öffne den Anwendungsordner</sys:String>
+    <sys:String x:Key="Shortcut_OpenAppFolder_Gesture">Strg+Umschalt+F</sys:String>
+    <sys:String x:Key="Shortcut_OpenSettingsFile_Description">Öffne die Einstellungsdatei</sys:String>
+    <sys:String x:Key="Shortcut_OpenSettingsFile_Gesture">Strg+Umschalt+S</sys:String>
+    <sys:String x:Key="Shortcut_RefreshUpdates_Description">Aktualisierungen aktualisieren</sys:String>
+    <sys:String x:Key="Shortcut_RefreshUpdates_Gesture">F5</sys:String>
+    <sys:String x:Key="Shortcut_RemoveColumnSort_Description">Spaltensortierung entfernen</sys:String>
+    <sys:String x:Key="Shortcut_RemoveColumnSort_Gesture">Strg+R</sys:String>
+    <sys:String x:Key="Shortcut_ToggleDetails_Description">Details-Bereich umschalten</sys:String>
+    <sys:String x:Key="Shortcut_ToggleDetails_Gesture">Strg+D</sys:String>
+    <sys:String x:Key="Shortcut_ToggleExcluded_Description">Ausgeschlossene Elemente umschalten</sys:String>
+    <sys:String x:Key="Shortcut_ToggleExcluded_Gesture">Strg+E</sys:String>
 </ResourceDictionary>
 
 <!--
