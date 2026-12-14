@@ -132,6 +132,8 @@ internal sealed partial class UserSettings : ConfigManager<UserSettings>
     /// </summary>
     [ObservableProperty]
     private bool _shortcutExpanderOpen = true;
+
+    /// <summary>
     /// Show the copy button next to each item.
     /// </summary>
     [ObservableProperty]
