@@ -441,8 +441,8 @@ internal sealed partial class NavigationViewModel : ObservableObject
                 DecreaseFontSize();
                 break;
         }
-    #endregion Key down events
     }
+    #endregion Key down events
 
     #region Helper methods for key down events
     private static void ChangeDateFormat()
@@ -541,7 +541,7 @@ internal sealed partial class NavigationViewModel : ObservableObject
                 break;
             case "date":
                 composite = null;
-                messageTxt  = GetStringResource("MsgText_DateFormatChange");
+                messageTxt = GetStringResource("MsgText_DateFormatChange");
                 break;
         }
 
@@ -550,7 +550,7 @@ internal sealed partial class NavigationViewModel : ObservableObject
             string message = string.Format(CultureInfo.InvariantCulture, composite, messageVar);
             SnackbarMsg.ClearAndQueueMessage(message, 2000);
         }
-        else if(!string.IsNullOrEmpty(messageTxt))
+        else if (!string.IsNullOrEmpty(messageTxt))
         {
             SnackbarMsg.ClearAndQueueMessage(messageTxt, 2000);
         }

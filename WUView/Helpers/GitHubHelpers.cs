@@ -159,7 +159,7 @@ internal static class GitHubHelpers
         {
             _log.Error(ex, "Get latest release from GitHub failed.");
             CheckFailed();
-            return new ();
+            return new();
         }
     }
     #endregion Get latest release

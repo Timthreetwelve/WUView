@@ -70,6 +70,5 @@ internal static class TextFileViewer
             _log.Error($"Unable to open {fname}. {ex.Message} ");
         }
     }
-#endregion Text file viewer
-
+    #endregion Text file viewer
 }
